@@ -6,7 +6,7 @@ Endpoint para que los usuarios puedan iniciar sesion, al tener exito se devuelve
 * Body
 > * email string required
 > * password string required
-* Respuesta
+* Respuesta exitosa
 
 `{
     "success": true,
