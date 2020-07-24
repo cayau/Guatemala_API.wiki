@@ -2,11 +2,12 @@ Endpoint para que los usuarios puedan iniciar sesion, al tener exito se devuelve
 
 * Metodo: POST
 * Headers
-* * Accept applications/json
+ * Accept applications/json
 * Body
-* * email string required
-* * password string required
+ * email string required
+ * password string required
 * Respuesta
+
 `{
     "success": true,
     "response": {
