@@ -1,7 +1,8 @@
 Bienvenido a Guatemala_API wiki!
 
 Endpoints
-* api/login
-* api/get-promotions
-* api/get-promotion-by-id
+
+> > POST api/login
+> > POST api/get-promotions
+> > POST api/get-promotion-by-id
 
