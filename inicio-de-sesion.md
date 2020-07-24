@@ -1,5 +1,6 @@
 Endpoint para que los usuarios puedan iniciar sesion, al tener exito se devuelve la informacion del usuario junton con un token para poder consumir los metodos protegidos por autenticacion
 
+* Endpoint: api/login
 * Metodo: POST
 * Headers
 > * Accept applications/json
